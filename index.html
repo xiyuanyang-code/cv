@@ -78,16 +78,16 @@
         <h2 class="section-title">About Me</h2>
         <div class="section-body">
           <p>
-            <b>Xiyuan Yang (杨希渊)</b> is now an undergraduate in School of Artificial Intelligence, Shanghai Jiao Tong University (<b>SJTU-SAI</b>). He ranked <b>SECOND of 66</b> in grades and received honors including the <b>National Scholarship</b> (<b>6</b> scholarships in total). He joined the research group <b>MAGIC</b> in SJTU, under the supervision of Prof. <a href="https://siheng-chen.github.io/">Siheng Chen</a>.
+            I am <b>Xiyuan Yang (杨希渊)</b>, an undergraduate in the School of Artificial Intelligence, Shanghai Jiao Tong University (<b>SJTU-SAI</b>). I ranked <b>2nd out of 66</b> in grades and received honors including the <b>National Scholarship</b> (<b>6</b> scholarships in total). I joined the research group <b>MAGIC</b> in SJTU, under the supervision of Prof. <a href="https://siheng-chen.github.io/">Siheng Chen</a>.
           </p>
           <p>
-            My research interests lie in continuously pushing the capability boundaries of language intelligence. I focus on two key directions: <b>scalable agentic data synthesis and training pipeline</b>, which generates high-quality instances and agent trajectories for mid-training and post-training, with a particular emphasis on improving performance on <b>long-horizon tasks</b>; and <b>recursive self-improvement (RSI) systems</b>, which enable efficient, iterative model improvement through both training-time and inference-time approaches, with a particular emphasis on enhancing models' capabilities for automated post-training.
+            My research focuses on pushing the frontiers of LLM capabilities through two directions: <b>scalable agentic data synthesis for mid-training and post-training</b>, generating high-quality instances(environments) and training trajectories to advance capabilities in long-horizon coding, automated post-training, front-3D tasks; and <b>recursive self-improvement (RSI) systems</b>, building autonomous systems that iteratively design, execute, and learn from post-training experiments to improve models over successive cycles.
           </p>
           <p>Topics I'm currently interested in:</p>
           <ul>
+            <li>Scalable Agentic Data/Environment Synthesis for Mid-Training and Post-Training</li>
             <li>Self-Evolving Agents for Autonomous LLM Post-Training (RSI)</li>
-            <li>Long-Horizon Agentic Instance Construction and Training</li>
-            <li>Agentic Harness Reinforcement Learning</li>
+            <li>Long Horizon Agentic Reinforcement Learning</li>
           </ul>
           <p><strong><a href="https://github.com/xiyuanyang-code/resume/releases/latest/download/XiyuanYang-Resume.pdf" target="_blank" rel="noopener">Download my CV</a></strong></p>
         </div>
@@ -165,7 +165,7 @@
                 </div>
                 <div class="publication-content">
                   <h4 class="publication-title">IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems</h4>
-                  <p class="author">Denoted as contributors.</p>
+                  <p class="author">Denoted as contributors. <span class="publication-category-tag publication-category-tag-training">Frontier-LLM-Training</span></p>
                   <div class="publication-links">
                     <!-- <a href="TODO" target="_blank">arXiv</a> / -->
                     <a href="https://github.com/IQuestLab/IQuest-Q1" target="_blank">Github</a> /
@@ -190,7 +190,7 @@
                 </div>
                 <div class="publication-content">
                   <h4 class="publication-title">RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement</h4>
-                  <p class="author">Yaxin Du*, <strong>Xiyuan Yang*</strong>, Zhifan Zhou, Yujie Ge, Cheng Wang, Jiajun Wang, Sijie Chen, Zehui Liu, Yuxin Zhang, Weicheng Gu, Julian Zhang, Zixing Lei, Siheng Chen</p>
+                  <p class="author">Yaxin Du*, <strong>Xiyuan Yang*</strong>, Zhifan Zhou, Yujie Ge, Cheng Wang, Jiajun Wang, Sijie Chen, Zehui Liu, Yuxin Zhang, Weicheng Gu, Julian Zhang, Zixing Lei, Siheng Chen <span class="publication-category-tag publication-category-tag-rsi">AutoPostTrain-RSI</span></p>
                   <div class="publication-links">
                     <a href="https://arxiv.org/pdf/2609.35561" target="_blank">arXiv</a> /
                     <a href="https://github.com/DorothyDUUU/RSI-Master" target="_blank">Code</a>
@@ -213,7 +213,7 @@
                 </div>
                 <div class="publication-content">
                   <h4 class="publication-title">DataMaster: Data-Centric Autonomous AI Research</h4>
-                  <p class="author">Yaxin Du*, <strong>Xiyuan Yang*</strong>, Zhifan Zhou, Wanxu Liu, Zixing Lei, Zimeng Chen, Fenyi Liu, Haotian Wu, Yuzhu Cai, Zexi Liu, Xinyu Zhu, WenHao Wang, Linfeng Zhang, Chen Qian, Siheng Chen</p>
+                  <p class="author">Yaxin Du*, <strong>Xiyuan Yang*</strong>, Zhifan Zhou, Wanxu Liu, Zixing Lei, Zimeng Chen, Fenyi Liu, Haotian Wu, Yuzhu Cai, Zexi Liu, Xinyu Zhu, WenHao Wang, Linfeng Zhang, Chen Qian, Siheng Chen <span class="publication-category-tag publication-category-tag-rsi">AutoPostTrain-RSI</span></p>
                   <div class="publication-links">
                     <a href="https://arxiv.org/pdf/2605.10906" target="_blank">arXiv</a> /
                     <a href="https://github.com/sjtu-sai-agents/DataMaster" target="_blank">Code</a> /
@@ -223,6 +223,29 @@
               </div>
               <div class="abstract">
                 We introduce <b>DataMaster</b>, a data-agent framework for task-conditioned autonomous data engineering. Given a fixed learning algorithm, DataMaster improves downstream performance by searching for external data, selecting and composing datasets, and applying cleaning or transformation. Its DataTree, shared Data Pool, and Global Memory coordinate branch exploration and reuse evidence, improving medal rate by 32.27% on MLE-Bench Lite and surpassing the instruct model on GPQA.
+              </div>
+            </div>
+
+            <!-- repofactory -->
+            <div class="publication-card publication-card-tagged">
+              <div class="publication-header">
+                <div class="publication-media-column">
+                  <div class="publication-image">
+                    <img src="assets/paper/repo-factory.png" alt="RepoFactory benchmark results and environment evolution comparison" width="100%">
+                  </div>
+                </div>
+                <div class="publication-content">
+                  <h4 class="publication-title">From Repositories to Training Environments: Scaling Long-Horizon Coding Agents with Environment Evolution Loop</h4>
+                  <p class="author">Yang Tian, Tianyu Zheng, <strong>Xiyuan Yang</strong>, Yaxin Du, Chengran Yang, Bo Zhao, Jian Yang, Bryan Dai <span class="publication-category-tag publication-category-tag-training">Frontier-LLM-Training</span></p>
+                  <div class="publication-links">
+                    <a href="https://arxiv.org/abs/2611.21152" target="_blank" rel="noopener">arXiv</a> /
+                    <a href="https://github.com/IQuestLab/RepoFactory" target="_blank" rel="noopener">GitHub</a> /
+                    <a href="https://huggingface.co/datasets/IQuestLab/RepoFactory" target="_blank" rel="noopener">Hugging Face</a>
+                  </div>
+                </div>
+              </div>
+              <div class="abstract">
+                We introduce <b>RepoFactory</b>, an automated pipeline that converts real repositories into verifiable training environments for building complete projects from language specifications. Its <b>Environment Evolution Loop</b> uses timely proxy feedback to jointly optimize environment validity, structural coupling, and implementation scope. RepoFactory produces 10,159 environments across 17 software domains. Training Qwen3.5-35B-A3B on these environments yields RepoHorizen-35B-A3B, with gains of 22.6 percentage points on NL2Repo-Bench and 8.5 points on average across five long-horizon coding and agentic benchmarks, compared with 17.5 and 6.4 points without environment evolution.
               </div>
             </div>
 
@@ -237,7 +260,7 @@
                 </div>
                 <div class="publication-content">
                   <h4 class="publication-title">MCP-Persona: Benchmarking LLM Agents on Real-World Personal Applications via Environment Simulation</h4>
-                  <p class="author">Wenhao Wang*, Peizhi Niu*, Gongyi Zou*, <strong>Xiyuan Yang*</strong>, Jingxing Wang*, Haoting Shi, Yaxin Du, Jingyi Chai, Xianghe Pang, Shuo Tang, Yanfeng Wang, Siheng Chen</p>
+                  <p class="author">Wenhao Wang*, Peizhi Niu*, Gongyi Zou*, <strong>Xiyuan Yang*</strong>, Jingxing Wang*, Haoting Shi, Yaxin Du, Jingyi Chai, Xianghe Pang, Shuo Tang, Yanfeng Wang, Siheng Chen <span class="publication-category-tag publication-category-tag-benchmark">Agentic-Benchmark</span></p>
                   <div class="publication-links">
                     <a href="https://arxiv.org/pdf/2606.02470" target="_blank">arXiv</a> /
                     <!-- <a href="https://huggingface.co/datasets/Dorothydu/InfoMosaic_Bench" target="_blank">Dataset</a> / -->
@@ -261,7 +284,7 @@
                 </div>
                 <div class="publication-content">
                   <h4 class="publication-title">InfoMosaic-Bench: Evaluating Multi-Source Information Seeking in Tool-Augmented Agents</h4>
-                  <p class="author">Yaxin Du, Yuanshuo Zhang, <strong>Xiyuan Yang</strong>, Yifan Zhou, Cheng Wang, Gongyi Zou, Xianghe Pang, Wenhao Wang, Menglan Chen, Shuo Tang, Zhiyu Li, Feiyu Xiong, Siheng Chen</p>
+                  <p class="author">Yaxin Du, Yuanshuo Zhang, <strong>Xiyuan Yang</strong>, Yifan Zhou, Cheng Wang, Gongyi Zou, Xianghe Pang, Wenhao Wang, Menglan Chen, Shuo Tang, Zhiyu Li, Feiyu Xiong, Siheng Chen <span class="publication-category-tag publication-category-tag-benchmark">Agentic-Benchmark</span></p>
                   <div class="publication-links">
                     <a href="https://arxiv.org/pdf/2510.02271" target="_blank">arXiv</a> /
                     <a href="https://huggingface.co/datasets/Dorothydu/InfoMosaic_Bench" target="_blank">Dataset</a> /
