@@ -337,6 +337,11 @@ body.theme-luka .institution-logo {
   flex-shrink: 0;
 }
 
+body.theme-luka .institution-logo.institution-logo-hunyuan {
+  object-fit: contain;
+  padding: 8px;
+}
+
 body.theme-luka .experience-content {
   flex: 1;
 }
